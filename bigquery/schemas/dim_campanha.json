@@ -1,0 +1,38 @@
+[
+ {
+  "name": "campanha",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Nome na taxonomia NP_<região>_<canal>_<objetivo>_<aaaamm>_<tema>"
+ },
+ {
+  "name": "canal",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Canal de mídia"
+ },
+ {
+  "name": "regiao",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Região do país"
+ },
+ {
+  "name": "objetivo",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Objetivo"
+ },
+ {
+  "name": "ano_mes",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "aaaamm"
+ },
+ {
+  "name": "tema",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Tema"
+ }
+]

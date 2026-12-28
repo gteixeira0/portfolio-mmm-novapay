@@ -1,0 +1,56 @@
+[
+ {
+  "name": "data",
+  "type": "DATE",
+  "mode": "NULLABLE",
+  "description": "Dia"
+ },
+ {
+  "name": "regiao",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Região do país"
+ },
+ {
+  "name": "canal",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Canal de mídia"
+ },
+ {
+  "name": "campanha",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Nome na taxonomia NP_<região>_<canal>_<objetivo>_<aaaamm>_<tema>"
+ },
+ {
+  "name": "investimento",
+  "type": "NUMERIC",
+  "mode": "NULLABLE",
+  "description": "Como chegou; contém erro de moeda proposital"
+ },
+ {
+  "name": "impressoes",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "Impressões (no CRM, envios)"
+ },
+ {
+  "name": "cliques",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "Cliques; vazio para TV"
+ },
+ {
+  "name": "moeda",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Rótulo de moeda da exportação"
+ },
+ {
+  "name": "data_carga",
+  "type": "DATE",
+  "mode": "NULLABLE",
+  "description": "Data da carga"
+ }
+]

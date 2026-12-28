@@ -1,0 +1,44 @@
+[
+ {
+  "name": "semana",
+  "type": "DATE",
+  "mode": "NULLABLE",
+  "description": "Segunda-feira que abre a semana"
+ },
+ {
+  "name": "regiao",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Região do país"
+ },
+ {
+  "name": "canal",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Canal de mídia"
+ },
+ {
+  "name": "investimento",
+  "type": "NUMERIC",
+  "mode": "NULLABLE",
+  "description": "Investimento em R$"
+ },
+ {
+  "name": "impressoes",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "Impressões (no CRM, envios)"
+ },
+ {
+  "name": "cliques",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "Cliques; vazio para TV"
+ },
+ {
+  "name": "tem_valor_estimado",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Sim se algum dia da semana foi estimado"
+ }
+]

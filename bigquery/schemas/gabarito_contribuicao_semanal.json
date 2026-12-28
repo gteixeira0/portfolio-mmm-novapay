@@ -1,0 +1,26 @@
+[
+ {
+  "name": "semana",
+  "type": "DATE",
+  "mode": "NULLABLE",
+  "description": "Segunda-feira que abre a semana"
+ },
+ {
+  "name": "regiao",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Região do país"
+ },
+ {
+  "name": "origem",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Base ou canal"
+ },
+ {
+  "name": "contas_esperadas",
+  "type": "FLOAT",
+  "mode": "NULLABLE",
+  "description": "Contas causadas, antes do ruído"
+ }
+]

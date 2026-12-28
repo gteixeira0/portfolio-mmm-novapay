@@ -1,0 +1,32 @@
+[
+ {
+  "name": "regiao",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Região do país"
+ },
+ {
+  "name": "sigla",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Sigla"
+ },
+ {
+  "name": "populacao_censo_2022",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "População residente, IBGE Censo 2022"
+ },
+ {
+  "name": "presenca_novapay",
+  "type": "FLOAT",
+  "mode": "NULLABLE",
+  "description": "Fração dos clientes da marca na região (premissa)"
+ },
+ {
+  "name": "mercado_potencial",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "População do país distribuída pela presença da marca; escala regional do modelo"
+ }
+]

@@ -1,0 +1,36 @@
+canal,cenario,custo_por_conta
+TV,Modelo final,124.54
+TV,Versão D (mais nós),114.24
+TV,Expectativa de retorno menor,125.31
+TV,Expectativa de retorno maior,124.27
+TV,Sem avisar a Crise PIX,125.93
+YouTube,Modelo final,68.07
+YouTube,Versão D (mais nós),60.0
+YouTube,Expectativa de retorno menor,69.53
+YouTube,Expectativa de retorno maior,66.78
+YouTube,Sem avisar a Crise PIX,63.54
+Meta,Modelo final,154.2
+Meta,Versão D (mais nós),163.84
+Meta,Expectativa de retorno menor,168.66
+Meta,Expectativa de retorno maior,143.89
+Meta,Sem avisar a Crise PIX,49.0
+TikTok,Modelo final,54.41
+TikTok,Versão D (mais nós),56.08
+TikTok,Expectativa de retorno menor,56.21
+TikTok,Expectativa de retorno maior,53.72
+TikTok,Sem avisar a Crise PIX,44.06
+Google Search,Modelo final,92.5
+Google Search,Versão D (mais nós),113.74
+Google Search,Expectativa de retorno menor,102.72
+Google Search,Expectativa de retorno maior,85.38
+Google Search,Sem avisar a Crise PIX,114.14
+Influenciadores,Modelo final,124.39
+Influenciadores,Versão D (mais nós),131.11
+Influenciadores,Expectativa de retorno menor,134.03
+Influenciadores,Expectativa de retorno maior,118.28
+Influenciadores,Sem avisar a Crise PIX,117.17
+CRM,Modelo final,17.29
+CRM,Versão D (mais nós),15.08
+CRM,Expectativa de retorno menor,18.96
+CRM,Expectativa de retorno maior,15.49
+CRM,Sem avisar a Crise PIX,21.57

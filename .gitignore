@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+.venv/
+.env
+*sa-key*.json
+.ferramentas/
+.venv
+.venv.nosync/
+.ferramentas
+.ferramentas.nosync/
+dados/modelo/modelo.pkl
+dados/orcamento/curvas_amostras.npy
+# uso local: não vai para o GitHub
+painel_looker/
+docs/*_rascunho.md

@@ -1,0 +1,56 @@
+[
+ {
+  "name": "id",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "Ordem"
+ },
+ {
+  "name": "dimensao",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Dimensão de qualidade"
+ },
+ {
+  "name": "checagem",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "O que foi verificado"
+ },
+ {
+  "name": "tabela",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Tabela"
+ },
+ {
+  "name": "itens_avaliados",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "Itens avaliados"
+ },
+ {
+  "name": "itens_afetados",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "Itens com problema"
+ },
+ {
+  "name": "impacto_brl",
+  "type": "FLOAT",
+  "mode": "NULLABLE",
+  "description": "Valor afetado em R$"
+ },
+ {
+  "name": "situacao",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Passou, Corrigido ou Pendente"
+ },
+ {
+  "name": "acao",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Tratamento"
+ }
+]

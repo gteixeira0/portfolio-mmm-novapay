@@ -1,0 +1,12 @@
+id,dimensao,checagem,tabela,itens_avaliados,itens_afetados,impacto_brl,situacao,acao
+1,Conformidade,Nome da campanha segue a taxonomia,midia_diaria,38751,185,2513129.08,Corrigido,Nome padronizado por regra e conferido no cadastro de campanhas
+2,Unicidade,"Sem linhas duplicadas (data, região, canal, campanha)",midia_diaria,38751,65,648485.07,Corrigido,Carga repetida removida; mantida a primeira
+3,Acurácia,CPM dentro do padrão do canal (pega custo em moeda errada),midia_diaria,38686,35,296074.4,Corrigido,Custo estava em dólar com rótulo BRL; convertido pela cotação do dia (Banco Central)
+4,Completude,Sem dias faltando fora das pausas planejadas,midia_diaria,33593,5,54826.26,Corrigido,Valor estimado pela média do mesmo dia da semana anterior e da seguinte; linha marcada como estimada
+5,Validade,Região e canal existem no cadastro,midia_diaria,38696,0,0,Passou,Nenhuma ação necessária
+6,Validade,Sem investimento negativo ou zerado,midia_diaria,38696,0,0,Passou,Nenhuma ação necessária
+7,Validade,Cliques nunca maiores que impressões,midia_diaria,38696,0,0,Passou,Nenhuma ação necessária
+8,Completude,Todas as semanas e regiões têm contas,contas_semanais,765,0,0,Passou,Nenhuma ação necessária
+9,Consistência,Último clique soma o total de contas,ultimo_clique_semanal,765,0,0,Passou,Nenhuma ação necessária
+10,Consistência,Contas por último clique nunca maiores que os cliques,ultimo_clique_semanal,4590,0,0,Passou,Nenhuma ação necessária
+11,Completude,Controles preenchidos em todas as semanas,controles_semanais,153,0,0,Passou,Nenhuma ação necessária

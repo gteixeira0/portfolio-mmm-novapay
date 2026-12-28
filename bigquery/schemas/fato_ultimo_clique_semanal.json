@@ -1,0 +1,26 @@
+[
+ {
+  "name": "semana",
+  "type": "DATE",
+  "mode": "NULLABLE",
+  "description": "Segunda-feira que abre a semana"
+ },
+ {
+  "name": "regiao",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Região do país"
+ },
+ {
+  "name": "canal_ultimo_clique",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Canal que recebeu o crédito"
+ },
+ {
+  "name": "contas",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "Contas creditadas"
+ }
+]

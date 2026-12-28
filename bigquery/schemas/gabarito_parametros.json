@@ -1,0 +1,68 @@
+[
+ {
+  "name": "canal",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Canal de mídia"
+ },
+ {
+  "name": "decaimento",
+  "type": "FLOAT",
+  "mode": "NULLABLE",
+  "description": "Efeito que passa para a semana seguinte"
+ },
+ {
+  "name": "defasagem_max_semanas",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "Duração máxima do efeito"
+ },
+ {
+  "name": "ec",
+  "type": "FLOAT",
+  "mode": "NULLABLE",
+  "description": "Meia-saturação, em múltiplos da mediana"
+ },
+ {
+  "name": "inclinacao",
+  "type": "FLOAT",
+  "mode": "NULLABLE",
+  "description": "Inclinação da curva"
+ },
+ {
+  "name": "beta",
+  "type": "FLOAT",
+  "mode": "NULLABLE",
+  "description": "Efeito máximo por pessoa do mercado potencial"
+ },
+ {
+  "name": "mediana_investimento_por_mercado",
+  "type": "FLOAT",
+  "mode": "NULLABLE",
+  "description": "Escala da curva"
+ },
+ {
+  "name": "investimento_total",
+  "type": "FLOAT",
+  "mode": "NULLABLE",
+  "description": "R$ no período"
+ },
+ {
+  "name": "contas_incrementais",
+  "type": "FLOAT",
+  "mode": "NULLABLE",
+  "description": "Contas causadas pelo canal"
+ },
+ {
+  "name": "custo_por_conta_incremental",
+  "type": "FLOAT",
+  "mode": "NULLABLE",
+  "description": "R$"
+ },
+ {
+  "name": "custo_da_proxima_conta",
+  "type": "FLOAT",
+  "mode": "NULLABLE",
+  "description": "R$, custo marginal"
+ }
+]

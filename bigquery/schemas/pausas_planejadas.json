@@ -1,0 +1,32 @@
+[
+ {
+  "name": "canal",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Canal de mídia"
+ },
+ {
+  "name": "regiao",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Região do país"
+ },
+ {
+  "name": "inicio",
+  "type": "DATE",
+  "mode": "NULLABLE",
+  "description": "Primeiro dia"
+ },
+ {
+  "name": "fim",
+  "type": "DATE",
+  "mode": "NULLABLE",
+  "description": "Último dia"
+ },
+ {
+  "name": "motivo",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Teste regional, rodízio, troca de ferramenta ou crise"
+ }
+]

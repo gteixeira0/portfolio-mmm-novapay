@@ -1,0 +1,74 @@
+[
+ {
+  "name": "semana",
+  "type": "DATE",
+  "mode": "NULLABLE",
+  "description": "Segunda-feira que abre a semana"
+ },
+ {
+  "name": "conjunto",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "treino ou teste (últimas 13 semanas)"
+ },
+ {
+  "name": "selic_media",
+  "type": "FLOAT",
+  "mode": "NULLABLE",
+  "description": "Meta Selic média da semana, % a.a. (Banco Central)"
+ },
+ {
+  "name": "black_friday",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "1 na semana do evento"
+ },
+ {
+  "name": "pre_black_friday",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "1 na semana do evento"
+ },
+ {
+  "name": "decimo_terceiro",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "1 na semana do evento"
+ },
+ {
+  "name": "natal",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "1 na semana do evento"
+ },
+ {
+  "name": "ano_novo",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "1 na semana do evento"
+ },
+ {
+  "name": "carnaval",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "1 na semana do evento"
+ },
+ {
+  "name": "acao_concorrente",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "1 na semana do evento"
+ },
+ {
+  "name": "crise_pix",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "1 na semana do evento"
+ },
+ {
+  "name": "pos_crise_pix",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "1 na semana do evento"
+ }
+]

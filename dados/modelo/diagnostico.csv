@@ -1,0 +1,11 @@
+medida,valor,nota
+Convergência (R-hat máximo),1.0213,"Ideal abaixo de 1,1"
+Divergências na amostragem,11,de 4000 amostras
+"Erro nacional por semana, todas as semanas",0.0162,wMAPE
+R² nacional,0.9622,
+Semanas dentro da faixa de 90%,0.9346,"Ideal perto de 0,90"
+Erro em células sorteadas não vistas,0.0295,117 combinações de região e semana
+Erro nacional nas últimas 13 semanas não vistas,0.0492,wMAPE
+Erro de uma previsão simples nas mesmas 13 semanas,0.0518,Mesma semana do ano anterior ajustada pelo crescimento
+Parte das contas vinda da mídia,0.3604,Mediana
+Erro na semana da Crise PIX sem avisar o modelo,0.0693,Modelo acima do real

@@ -1,0 +1,7 @@
+plano,ganho_previsto,previsto_min,previsto_max,ganho_verdadeiro,ganho_verdadeiro_pct_total
+Atual,0.0,0.0,0.0,0,0.0
+Conservador,34487.0,21549.0,47165.0,36900,0.01061
+Recomendado,60135.0,34833.0,85166.0,62916,0.01809
+Arrojado,81061.0,40675.0,121004.0,79473,0.02285
+Pelo último clique,-38789.0,-57068.0,-19119.0,-28621,-0.00823
+Melhor possível (gabarito),,,,63477,0.01825

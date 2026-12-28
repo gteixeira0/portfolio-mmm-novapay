@@ -1,0 +1,8 @@
+canal,codigo_taxonomia,objetivo,tipo,aparece_no_ultimo_clique
+TV,TV,ALCANCE,Offline,Não
+YouTube,YOUTUBE,ALCANCE,Digital,Sim
+Meta,META,AQUISICAO,Digital,Sim
+TikTok,TIKTOK,AQUISICAO,Digital,Sim
+Google Search,SEARCH,AQUISICAO,Digital,Sim
+Influenciadores,INFLU,AQUISICAO,Digital,Sim
+CRM,CRM,REATIVACAO,Próprio,Sim

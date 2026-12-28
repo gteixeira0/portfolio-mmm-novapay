@@ -1,0 +1,20 @@
+[
+ {
+  "name": "semana",
+  "type": "DATE",
+  "mode": "NULLABLE",
+  "description": "Segunda-feira que abre a semana"
+ },
+ {
+  "name": "regiao",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Região do país"
+ },
+ {
+  "name": "novas_contas",
+  "type": "INTEGER",
+  "mode": "NULLABLE",
+  "description": "Contas abertas na semana"
+ }
+]

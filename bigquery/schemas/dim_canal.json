@@ -1,0 +1,32 @@
+[
+ {
+  "name": "canal",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Canal de mídia"
+ },
+ {
+  "name": "codigo_taxonomia",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Código usado no nome da campanha"
+ },
+ {
+  "name": "objetivo",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Objetivo na taxonomia"
+ },
+ {
+  "name": "tipo",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Offline, Digital ou Próprio"
+ },
+ {
+  "name": "aparece_no_ultimo_clique",
+  "type": "STRING",
+  "mode": "NULLABLE",
+  "description": "Sim/Não"
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "versao": "B",
+ "rhat_max": 1.0213,
+ "divergencias": 11,
+ "amostras": 4000,
+ "wmape_regiao_semana": 0.0275,
+ "wmape_nacional": 0.0162,
+ "r2_nacional": 0.9622,
+ "cobertura_faixa_90": 0.9346,
+ "participacao_midia": 0.3604
+}
